@@ -1,6 +1,6 @@
 Welcome to the terrario wiki!
 
-# APIドキュメントの反映について
+## APIドキュメントをWebサイトに適用する方法について
 ```
 npm run typedoc
 ```
